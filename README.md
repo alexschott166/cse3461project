@@ -5,7 +5,7 @@ To reproduce what was done in class, the following must be done:
 
 ## Set up environment
 1. Download and set up the provided VM at http://bit.ly/ngsdn-tutorial-ova
-2. Clone their sample files with `git clone -b advanced https://github.com/opennetworkinglab/ngsdn-tutorial --depth 1`
+2. Clone their sample files with `git clone -b advanced https://github.com/opennetworkinglab/ngsdn-tutorial --depth 1`. If the directory already exists, do `git pull origin advanced` instead.
 3. `cd ~/ngsdn-tutorial`
 4. Ensure dependencies are available with `make deps`
 
